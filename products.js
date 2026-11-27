@@ -147,21 +147,21 @@
 
     },
     subtitle: {
-      zh: '18 类设备 —— 可按名称、剂型或型号搜索',
-      en: '18 machine types — search by name, container or model',
-      ja: '18 機種 — 名称・容器・型式で検索',
-      ko: '18종 장비 — 이름·용기·모델로 검색',
-      ru: '18 тип машин — поиск по названию, таре или модели',
-      fr: '18 types de machines — recherche par nom, contenant ou modèle',
-      es: '18 tipos de máquina: busque por nombre, envase o modelo',
-      pt: '18 tipos de máquina: pesquise por nome, recipiente ou modelo',
-      th: '18 ประเภทเครื่องจักร — ค้นหาด้วยชื่อ ภาชนะ หรือรุ่น',
-      vi: '18 loại máy — tìm theo tên, dạng bao bì hoặc model',
-      bn: '২১ ধরনের যন্ত্র — নাম, পাত্র বা মডেল দিয়ে খুঁজুন',
-      ur: 'مشینوں کی 21 اقسام — نام، کنٹینر یا ماڈل سے تلاش کریں',
-      fa: '۲۱ نوع دستگاه — جستجو بر اساس نام، ظرف یا مدل',
+      zh: '{n} 类设备 —— 可按名称、剂型或型号搜索',
+      en: '{n} machine types — search by name, container or model',
+      ja: '{n} 機種 — 名称・容器・型式で検索',
+      ko: '{n}종 장비 — 이름·용기·모델로 검색',
+      ru: '{n} тип машин — поиск по названию, таре или модели',
+      fr: '{n} types de machines — recherche par nom, contenant ou modèle',
+      es: '{n} tipos de máquina: busque por nombre, envase o modelo',
+      pt: '{n} tipos de máquina: pesquise por nome, recipiente ou modelo',
+      th: '{n} ประเภทเครื่องจักร — ค้นหาด้วยชื่อ ภาชนะ หรือรุ่น',
+      vi: '{n} loại máy — tìm theo tên, dạng bao bì hoặc model',
+      bn: '{n} ধরনের যন্ত্র — নাম, পাত্র বা মডেল দিয়ে খুঁজুন',
+      ur: 'مشینوں کی {n} اقسام — نام، کنٹینر یا ماڈل سے تلاش کریں',
+      fa: '{n} نوع دستگاه — جستجو بر اساس نام، ظرف یا مدل',
 
-      ar: '18 نوع آلة — ابحث بالاسم أو الحاوية أو الموديل', de: '18 Maschinentypen — suchen nach Name, Behälter oder Modell', it: '18 tipi di macchine — cerca per nome, contenitore o modello',
+      ar: '{n} نوع آلة — ابحث بالاسم أو الحاوية أو الموديل', de: '{n} Maschinentypen — suchen nach Name, Behälter oder Modell', it: '{n} tipi di macchine — cerca per nome, contenitore o modello',
 
     },
     searchPh: {
@@ -896,6 +896,42 @@
       },
       specs: { model: 'VI-100 / 200 / 400 / 500', output: '100–500 containers/min', container: '2–30 ml', feature: 'Up to 5 camera stations, optional HGA headspace analysis' }
     },
+
+    {
+      id: 'pupsit-su', cat: 'lab', img: '/images/p24-pupsit.jpg',
+      kw: 'PUPSIT pre-use post-sterilization integrity test single-use filter disposable SU aseptic filtration tester 5 inch',
+      name: {
+        en: 'PUPSIT integrity test system', zh: '一次性 PUPSIT 完整性测试系统',
+        ja: '使い捨てPUPSIT完全性試験システム', ko: '일회용 PUPSIT 완전성 시험 시스템',
+        ru: 'Система испытания целостности PUPSIT однократного применения', fr: "Système de test d'intégrité PUPSIT à usage unique",
+        es: 'Sistema de prueba de integridad PUPSIT de un solo uso', pt: 'Sistema de teste de integridade PUPSIT de uso único',
+        th: 'ระบบทดสอบความสมบูรณ์ PUPSIT แบบใช้ครั้งเดียว', vi: 'Hệ thống kiểm tra toàn vẹn PUPSIT dùng một lần',
+        bn: 'সিঙ্গেল-ইউজ PUPSIT অখণ্ডতা পরীক্ষা সিস্টেম', ur: 'سنگل یوز PUPSIT سالمیت ٹیسٹ سسٹم',
+        fa: 'سیستم آزمون یکپارچگی PUPSIT یکبار مصرف',
+
+        ar: 'نظام اختبار السلامة PUPSIT للاستخدام الواحد', de: 'PUPSIT-Integritätstestsystem für Einweggebrauch', it: 'Sistema di test di integrità PUPSIT monouso',
+
+      },
+      desc: {
+        en: 'Automated pre-use post-sterilisation integrity test system for single-use filters. Irradiated SU flow path, no cleaning validation; constant-flow, constant-pressure and ΔP test modes; WinCC with GAMP5 and 21 CFR Part 11.',
+        zh: '一次性滤器使用前灭菌后完整性测试自动化系统。辐照灭菌一次性流路即开即用，无需清洗验证；支持恒流、恒压与 ΔP 测试模式；WinCC 控制符合 GAMP5 与 21 CFR Part 11。',
+        ja: '使い捨てフィルターの使用前・滅菌後完全性試験の自動システム。照射済みSU流路で洗浄バリデーション不要。定流量・定圧・ΔP試験に対応。WinCCはGAMP5と21 CFR Part 11に準拠。',
+        ko: '일회용 필터의 사용 전·멸균 후 완전성 시험 자동화 시스템. 조사 처리된 SU 유로로 세척 밸리데이션 불필요. 정유량·정압·ΔP 시험 모드 지원. WinCC는 GAMP5 및 21 CFR Part 11 준수.',
+        ru: 'Автоматическая система испытания целостности одноразовых фильтров до использования после стерилизации. Облучённый SU-тракт, валидация мойки не требуется. Режимы постоянного расхода, давления и ΔP. WinCC по GAMP5 и 21 CFR Part 11.',
+        fr: "Système automatisé de test d'intégrité des filtres à usage unique avant usage après stérilisation. Trajet SU irradié, aucune validation de nettoyage ; modes débit constant, pression constante et ΔP ; WinCC conforme GAMP5 et 21 CFR Part 11.",
+        es: 'Sistema automatizado de prueba de integridad de filtros de un solo uso antes del uso tras la esterilización. Recorrido SU irradiado, sin validación de limpieza; modos de caudal constante, presión constante y ΔP; WinCC conforme a GAMP5 y 21 CFR Part 11.',
+        pt: 'Sistema automatizado de teste de integridade de filtros de uso único antes do uso após esterilização. Percurso SU irradiado, sem validação de limpeza; modos de vazão constante, pressão constante e ΔP; WinCC conforme GAMP5 e 21 CFR Part 11.',
+        th: 'ระบบอัตโนมัติสำหรับทดสอบความสมบูรณ์ของฟิลเตอร์ใช้ครั้งเดียวก่อนใช้หลังการฆ่าเชื้อ ทางเดิน SU ผ่านการฉายรังสี ไม่ต้องทำ cleaning validation รองรับโหมด flow คงที่ แรงดันคงที่ และ ΔP ควบคุมด้วย WinCC ตาม GAMP5 และ 21 CFR Part 11',
+        vi: 'Hệ thống tự động kiểm tra toàn vẹn màng lọc dùng một lần trước sử dụng sau tiệt trùng. Đường ống SU đã chiếu xạ, không cần validation vệ sinh; chế độ lưu lượng không đổi, áp suất không đổi và ΔP; WinCC theo GAMP5 và 21 CFR Part 11.',
+        bn: 'সিঙ্গেল-ইউজ ফিল্টারের ব্যবহার-পূর্ব, জীবাণুমুক্তকরণ-পরবর্তী অখণ্ডতা পরীক্ষার স্বয়ংক্রিয় সিস্টেম। বিকিরিত SU ফ্লো পাথ, ক্লিনিং ভ্যালিডেশন লাগে না; কনস্ট্যান্ট ফ্লো, কনস্ট্যান্ট প্রেশার ও ΔP মোড; WinCC, GAMP5 ও 21 CFR Part 11 অনুসারী।',
+        ur: 'سنگل یوز فلٹرز کے استعمال سے پہلے، جراثیم کشی کے بعد سالمیت جانچنے کا خودکار نظام۔ شعاع زدہ SU بہاؤ راستہ، کلیننگ ویلیڈیشن درکار نہیں؛ مستقل بہاؤ، مستقل دباؤ اور ΔP موڈ؛ WinCC، GAMP5 اور 21 CFR Part 11 کے مطابق۔',
+        fa: 'سیستم خودکار آزمون یکپارچگی فیلترهای یکبار مصرف پیش از استفاده و پس از استریل. مسیر SU پرتودیده، بدون نیاز به اعتبارسنجی شستشو؛ حالت‌های دبی ثابت، فشار ثابت و ΔP؛ WinCC مطابق GAMP5 و 21 CFR Part 11.',
+
+        ar: 'نظام آلي لاختبار سلامة الفلاتر أحادية الاستخدام قبل الاستخدام بعد التعقيم. مسار SU مشعّ، دون الحاجة إلى التحقق من التنظيف؛ أوضاع التدفق الثابت والضغط الثابت وΔP؛ WinCC وفق GAMP5 و21 CFR Part 11.', de: 'Automatisches Integritätstestsystem für Einwegfilter vor Gebrauch nach der Sterilisation. Bestrahlter SU-Fließweg, keine Reinigungsvalidierung erforderlich; Konstantfluss-, Konstantdruck- und ΔP-Modi; WinCC nach GAMP5 und 21 CFR Part 11.', it: 'Sistema automatico di test di integrità per filtri monouso prima dell uso dopo la sterilizzazione. Percorso SU irradiato, nessuna validazione di pulizia; modalità portata costante, pressione costante e ΔP; WinCC conforme a GAMP5 e 21 CFR Part 11.',
+
+      },
+      specs: { model: 'PUPSIT 5in SU', flow: '180 L/h process · 120 L/h WFI flush', filter: '5 in single-use filter assembly', size: '1641 × 879 × 1882 mm', weight: '≈300 kg', power: 'AC 220 V / 50 Hz', air: '5–7 bar · 50 Nl/min' }
+    },
     {
       id: 'lab-vial-filler', cat: 'lab', img: '/images/p18-lab-vial-filler.jpg',
       kw: 'laboratory bench-top vial filling machine small batch R&D peristaltic',
@@ -1106,41 +1142,6 @@
       },
       specs: { model: 'QKB S150', sterilant: '30–35% H₂O₂', control: '7" HMI', weight: '≈15 kg', power: 'AC 220 V / 50 Hz / 1.5 kW', decontam: '6-log', volume: '300 m³', cert: 'FDA 21 CFR Part 11 · GMP' }
     },
-   {
-      id: 'pupsit-su', cat: 'single', img: '/images/p24-pupsit.jpg',
-      kw: 'PUPSIT pre-use post-sterilization integrity test single-use filter disposable SU aseptic filtration tester 5 inch',
-      name: {
-        en: 'PUPSIT integrity test system', zh: '一次性 PUPSIT 完整性测试系统',
-        ja: '使い捨てPUPSIT完全性試験システム', ko: '일회용 PUPSIT 완전성 시험 시스템',
-        ru: 'Система испытания целостности PUPSIT однократного применения', fr: "Système de test d'intégrité PUPSIT à usage unique",
-        es: 'Sistema de prueba de integridad PUPSIT de un solo uso', pt: 'Sistema de teste de integridade PUPSIT de uso único',
-        th: 'ระบบทดสอบความสมบูรณ์ PUPSIT แบบใช้ครั้งเดียว', vi: 'Hệ thống kiểm tra toàn vẹn PUPSIT dùng một lần',
-        bn: 'সিঙ্গেল-ইউজ PUPSIT অখণ্ডতা পরীক্ষা সিস্টেম', ur: 'سنگل یوز PUPSIT سالمیت ٹیسٹ سسٹم',
-        fa: 'سیستم آزمون یکپارچگی PUPSIT یکبار مصرف',
-
-        ar: 'نظام اختبار السلامة PUPSIT للاستخدام الواحد', de: 'PUPSIT-Integritätstestsystem für Einweggebrauch', it: 'Sistema di test di integrità PUPSIT monouso',
-
-      },
-      desc: {
-        en: 'Automated pre-use post-sterilisation integrity test system for single-use filters. Irradiated SU flow path, no cleaning validation; constant-flow, constant-pressure and ΔP test modes; WinCC with GAMP5 and 21 CFR Part 11.',
-        zh: '一次性滤器使用前灭菌后完整性测试自动化系统。辐照灭菌一次性流路即开即用，无需清洗验证；支持恒流、恒压与 ΔP 测试模式；WinCC 控制符合 GAMP5 与 21 CFR Part 11。',
-        ja: '使い捨てフィルターの使用前・滅菌後完全性試験の自動システム。照射済みSU流路で洗浄バリデーション不要。定流量・定圧・ΔP試験に対応。WinCCはGAMP5と21 CFR Part 11に準拠。',
-        ko: '일회용 필터의 사용 전·멸균 후 완전성 시험 자동화 시스템. 조사 처리된 SU 유로로 세척 밸리데이션 불필요. 정유량·정압·ΔP 시험 모드 지원. WinCC는 GAMP5 및 21 CFR Part 11 준수.',
-        ru: 'Автоматическая система испытания целостности одноразовых фильтров до использования после стерилизации. Облучённый SU-тракт, валидация мойки не требуется. Режимы постоянного расхода, давления и ΔP. WinCC по GAMP5 и 21 CFR Part 11.',
-        fr: "Système automatisé de test d'intégrité des filtres à usage unique avant usage après stérilisation. Trajet SU irradié, aucune validation de nettoyage ; modes débit constant, pression constante et ΔP ; WinCC conforme GAMP5 et 21 CFR Part 11.",
-        es: 'Sistema automatizado de prueba de integridad de filtros de un solo uso antes del uso tras la esterilización. Recorrido SU irradiado, sin validación de limpieza; modos de caudal constante, presión constante y ΔP; WinCC conforme a GAMP5 y 21 CFR Part 11.',
-        pt: 'Sistema automatizado de teste de integridade de filtros de uso único antes do uso após esterilização. Percurso SU irradiado, sem validação de limpeza; modos de vazão constante, pressão constante e ΔP; WinCC conforme GAMP5 e 21 CFR Part 11.',
-        th: 'ระบบอัตโนมัติสำหรับทดสอบความสมบูรณ์ของฟิลเตอร์ใช้ครั้งเดียวก่อนใช้หลังการฆ่าเชื้อ ทางเดิน SU ผ่านการฉายรังสี ไม่ต้องทำ cleaning validation รองรับโหมด flow คงที่ แรงดันคงที่ และ ΔP ควบคุมด้วย WinCC ตาม GAMP5 และ 21 CFR Part 11',
-        vi: 'Hệ thống tự động kiểm tra toàn vẹn màng lọc dùng một lần trước sử dụng sau tiệt trùng. Đường ống SU đã chiếu xạ, không cần validation vệ sinh; chế độ lưu lượng không đổi, áp suất không đổi và ΔP; WinCC theo GAMP5 và 21 CFR Part 11.',
-        bn: 'সিঙ্গেল-ইউজ ফিল্টারের ব্যবহার-পূর্ব, জীবাণুমুক্তকরণ-পরবর্তী অখণ্ডতা পরীক্ষার স্বয়ংক্রিয় সিস্টেম। বিকিরিত SU ফ্লো পাথ, ক্লিনিং ভ্যালিডেশন লাগে না; কনস্ট্যান্ট ফ্লো, কনস্ট্যান্ট প্রেশার ও ΔP মোড; WinCC, GAMP5 ও 21 CFR Part 11 অনুসারী।',
-        ur: 'سنگل یوز فلٹرز کے استعمال سے پہلے، جراثیم کشی کے بعد سالمیت جانچنے کا خودکار نظام۔ شعاع زدہ SU بہاؤ راستہ، کلیننگ ویلیڈیشن درکار نہیں؛ مستقل بہاؤ، مستقل دباؤ اور ΔP موڈ؛ WinCC، GAMP5 اور 21 CFR Part 11 کے مطابق۔',
-        fa: 'سیستم خودکار آزمون یکپارچگی فیلترهای یکبار مصرف پیش از استفاده و پس از استریل. مسیر SU پرتودیده، بدون نیاز به اعتبارسنجی شستشو؛ حالت‌های دبی ثابت، فشار ثابت و ΔP؛ WinCC مطابق GAMP5 و 21 CFR Part 11.',
-
-        ar: 'نظام آلي لاختبار سلامة الفلاتر أحادية الاستخدام قبل الاستخدام بعد التعقيم. مسار SU مشعّ، دون الحاجة إلى التحقق من التنظيف؛ أوضاع التدفق الثابت والضغط الثابت وΔP؛ WinCC وفق GAMP5 و21 CFR Part 11.', de: 'Automatisches Integritätstestsystem für Einwegfilter vor Gebrauch nach der Sterilisation. Bestrahlter SU-Fließweg, keine Reinigungsvalidierung erforderlich; Konstantfluss-, Konstantdruck- und ΔP-Modi; WinCC nach GAMP5 und 21 CFR Part 11.', it: 'Sistema automatico di test di integrità per filtri monouso prima dell uso dopo la sterilizzazione. Percorso SU irradiato, nessuna validazione di pulizia; modalità portata costante, pressione costante e ΔP; WinCC conforme a GAMP5 e 21 CFR Part 11.',
-
-      },
-      specs: { model: 'PUPSIT 5in SU', flow: '180 L/h process · 120 L/h WFI flush', filter: '5 in single-use filter assembly', size: '1641 × 879 × 1882 mm', weight: '≈300 kg', power: 'AC 220 V / 50 Hz', air: '5–7 bar · 50 Nl/min' }
-    }
   ];
 
   /* ---------- 规格值翻译 ----------
@@ -1771,7 +1772,8 @@
   function renderStatic() {
     document.getElementById('catBadge').textContent = t(UI.badge);
     document.getElementById('catTitle').textContent = t(UI.title);
-    document.getElementById('catSub').textContent = t(UI.subtitle);
+    /* 数量取自 CATALOG，避免以后增删产品又和文案对不上 */
+    document.getElementById('catSub').textContent = String(t(UI.subtitle)).split('{n}').join(CATALOG.length);
     searchEl.placeholder = t(UI.searchPh);
     document.getElementById('catClear').textContent = t(UI.clear);
   }
